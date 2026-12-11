@@ -1,0 +1,25 @@
+# Entornos virtuales y compilados de Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Empaquetado PyInstaller (.exe)
+build/
+dist/
+*.spec
+
+# Bases de datos locales y reportes generados
+*.db
+*.sqlite3
+*.xlsx
+tickets/
+
+# Certificados digitales y claves privadas (ARCA / AFIP)
+*.crt
+*.key
+*.pem
+generar_claves.py
+
+# Variables de entorno
+.env
